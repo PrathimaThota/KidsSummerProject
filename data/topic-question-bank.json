@@ -1,0 +1,58 @@
+{
+  "Decimals": [
+    "Write in decimal form: (a) 7/10 (b) 35/100 (c) 403/1000.",
+    "Arrange in ascending order: 3.45, 3.405, 3.5, 3.054.",
+    "Add: 18.75 + 6.8 + 0.45.",
+    "Subtract: 42.6 - 17.85.",
+    "A rope is 12.5 m long. 3.75 m is cut off. How much rope remains?"
+  ],
+  "Area and perimeter": [
+    "Find the perimeter of a rectangle with length 14 cm and breadth 9 cm.",
+    "Find the area of a rectangle with length 16 cm and breadth 7 cm.",
+    "A square has side 13 cm. Find its area and perimeter.",
+    "A park is 25 m long and 18 m wide. Find the fencing length needed.",
+    "If perimeter of a square is 48 cm, find the length of one side."
+  ],
+  "Fractions": [
+    "Convert to like fractions: 3/4 and 5/6.",
+    "Add: 7/12 + 1/6.",
+    "Subtract: 5/8 - 1/4.",
+    "Find 3/5 of 45.",
+    "A pizza is divided into 12 slices. Rahul ate 5 slices. What fraction is left?"
+  ],
+  "Place value": [
+    "Write the place value of 7 in 47,356.",
+    "Write the expanded form of 96,408.",
+    "Write in words: 5,07,219.",
+    "Form the greatest and smallest 4-digit numbers using 9, 1, 0, 4 (without repetition).",
+    "Arrange in descending order: 75,040; 75,400; 70,540; 74,500."
+  ],
+  "Paragraph writing": [
+    "Write a paragraph (120-150 words) on 'A Visit to a Science Museum'.",
+    "Write a paragraph (120-150 words) on 'How I Spend My Summer Vacation'.",
+    "Write a paragraph on 'Importance of Reading Books' with introduction, body, and conclusion.",
+    "Write a paragraph describing your favorite festival and how you celebrate it.",
+    "Write a paragraph on 'Cleanliness in School' using at least 8 meaningful sentences."
+  ],
+  "Reading comprehension": [
+    "Read an unseen passage and answer: main idea, title, two factual answers, one inference.",
+    "Find meanings of five highlighted words from the passage and use each in a sentence.",
+    "Identify whether statements are true/false based on the passage.",
+    "Write two questions that can be answered from the passage and then answer them.",
+    "Summarize the passage in 5-6 lines in your own words."
+  ],
+  "Word meanings": [
+    "Write meanings and one sentence each for: eager, gentle, rare, observe, improve.",
+    "Match the words with meanings: ancient, rapid, secure, admire, vanish.",
+    "Write one synonym and one antonym for: bright, brave, honest, narrow, victory.",
+    "Use the correct word in sentence: affect/effect, accept/except, quite/quiet.",
+    "Choose suitable words to complete 10 blanks from the given word box."
+  ],
+  "Grammar: nouns, verbs, tenses": [
+    "Identify nouns and verbs in 10 given sentences.",
+    "Change tense as directed (present to past, past to future) for 10 sentences.",
+    "Fill in the blanks with correct verb forms.",
+    "Rewrite 8 sentences correcting subject-verb agreement errors.",
+    "Classify words into common/proper nouns and action/helping verbs."
+  ]
+}

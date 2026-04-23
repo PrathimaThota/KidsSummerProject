@@ -1,0 +1,72 @@
+{
+  "Nursery": {
+    "English": ["Phonics", "Rhyming words", "Picture comprehension", "Simple sentences", "Word meanings"],
+    "Mathematics": ["Numbers 1-20", "Simple addition", "Shapes", "Patterns", "Measurement basics"],
+    "EVS": ["Myself and family", "Plants and animals", "Weather", "Food habits", "Neighborhood"]
+  },
+  "1st": {
+    "English": ["Sentence formation", "Reading comprehension", "Word meanings", "Rhyming words", "Paragraph writing"],
+    "Mathematics": ["Place value", "Simple addition", "Word problems", "Shapes", "Measurement basics"],
+    "EVS": ["Water", "Health and hygiene", "Community helpers", "Natural resources", "Transport and communication"],
+    "Computer": ["Computer parts", "Mouse and keyboard", "Digital drawing", "Safe device use", "File handling"]
+  },
+  "2nd": {
+    "English": ["Sentence formation", "Reading comprehension", "Synonyms and antonyms", "Grammar: nouns, verbs, tenses", "Paragraph writing"],
+    "Mathematics": ["Place value", "Fractions", "Word problems", "Measurement basics", "Patterns"],
+    "EVS": ["Natural resources", "Transport and communication", "Community helpers", "Health and hygiene", "Water"],
+    "Computer": ["Computer parts", "File handling", "Typing skills", "Internet safety", "Digital drawing"]
+  },
+  "3rd": {
+    "English": ["Paragraph writing", "Reading comprehension", "Synonyms and antonyms", "Sentence formation", "Grammar: nouns, verbs, tenses"],
+    "Mathematics": ["Place value", "Fractions", "Area and perimeter", "Word problems", "Decimals"],
+    "EVS": ["Natural resources", "Water", "Transport and communication", "Health and hygiene", "Community helpers"],
+    "Computer": ["Word processing", "Typing skills", "Internet safety", "Presentations", "File handling"]
+  },
+  "4th": {
+    "English": ["Paragraph writing", "Reading comprehension", "Word meanings", "Grammar: nouns, verbs, tenses", "Sentence formation"],
+    "Mathematics": ["Decimals", "Area and perimeter", "Fractions", "Place value", "Word problems"],
+    "EVS": ["Natural resources", "Water", "Community helpers", "Transport and communication", "Health and hygiene"],
+    "Computer": ["Word processing", "Presentations", "Spreadsheets", "Internet safety", "Typing skills"]
+  },
+  "5th": {
+    "English": ["Paragraph writing", "Reading comprehension", "Synonyms and antonyms", "Grammar: nouns, verbs, tenses", "Sentence formation"],
+    "Mathematics": ["Decimals", "Fractions", "Area and perimeter", "Word problems", "Place value"],
+    "EVS": ["Natural resources", "Water", "Transport and communication", "Health and hygiene", "Community helpers"],
+    "Computer": ["Word processing", "Presentations", "Spreadsheets", "Internet safety", "Typing skills"]
+  },
+  "6th": {
+    "English": ["Descriptive paragraph writing", "Discursive comprehension", "Vocabulary in context", "Grammar: tenses, voice, modals", "Editing and omission"],
+    "Mathematics": ["Integers and rational numbers", "Algebraic expressions", "Linear equations", "Statistics and probability", "Surface area and volume"],
+    "Science": ["Force and motion", "Light and shadows", "Matter around us", "Plants and reproduction", "Simple machines"],
+    "Social Science": ["Early civilizations", "Indian geography", "Resources and livelihoods", "Local governance", "Our heritage"],
+    "Computer": ["Algorithms and logic", "Coding constructs", "Data handling", "Cyber security", "AI basics"]
+  },
+  "7th": {
+    "English": ["Descriptive paragraph writing", "Discursive comprehension", "Vocabulary in context", "Grammar: tenses, voice, modals", "Editing and omission"],
+    "Mathematics": ["Integers and rational numbers", "Algebraic expressions", "Linear equations", "Statistics and probability", "Surface area and volume"],
+    "Science": ["Force and motion", "Light and shadows", "Matter around us", "Electricity", "Our environment"],
+    "Social Science": ["Constitution", "Democracy and institutions", "Climate and resources", "Development", "Federalism"],
+    "Computer": ["Algorithms and logic", "Coding constructs", "Data handling", "Cyber security", "AI basics"]
+  },
+  "8th": {
+    "English": ["Descriptive paragraph writing", "Discursive comprehension", "Vocabulary in context", "Grammar: tenses, voice, modals", "Editing and omission"],
+    "Mathematics": ["Integers and rational numbers", "Algebraic expressions", "Linear equations", "Surface area and volume", "Statistics and probability"],
+    "Science": ["Chemical reactions", "Life processes", "Electricity", "Our environment", "Metals and non-metals"],
+    "Social Science": ["Constitution", "Democracy and institutions", "Climate and resources", "Development", "Federalism"],
+    "Computer": ["Algorithms and logic", "Coding constructs", "Data handling", "Cyber security", "AI basics"]
+  },
+  "9th": {
+    "English": ["Descriptive paragraph writing", "Discursive comprehension", "Vocabulary in context", "Grammar: tenses, voice, modals", "Editing and omission"],
+    "Mathematics": ["Algebraic expressions", "Linear equations", "Surface area and volume", "Statistics and probability", "Integers and rational numbers"],
+    "Science": ["Chemical reactions", "Life processes", "Electricity", "Our environment", "Metals and non-metals"],
+    "Social Science": ["Constitution", "Democracy and institutions", "Climate and resources", "Development", "Federalism"],
+    "Computer": ["Algorithms and logic", "Coding constructs", "Data handling", "Cyber security", "AI basics"]
+  },
+  "10th": {
+    "English": ["Descriptive paragraph writing", "Discursive comprehension", "Vocabulary in context", "Grammar: tenses, voice, modals", "Editing and omission"],
+    "Mathematics": ["Linear equations", "Algebraic expressions", "Surface area and volume", "Statistics and probability", "Integers and rational numbers"],
+    "Science": ["Chemical reactions", "Life processes", "Electricity", "Metals and non-metals", "Our environment"],
+    "Social Science": ["Constitution", "Democracy and institutions", "Climate and resources", "Development", "Federalism"],
+    "Computer": ["Algorithms and logic", "Coding constructs", "Data handling", "Cyber security", "AI basics"]
+  }
+}
